@@ -183,7 +183,7 @@ const Home = () => {
                 <p className="text-base md:text-lg text-gray-400 max-w-xl leading-relaxed font-light"
                   data-aos="fade-up"
                   data-aos-delay="1000">
-                  Designing innovative, functional, and user-centric software solutions for the digital landscape.
+                  MDesigning innovative, functional, and user-centric software solutions for the digital landscape.
                 </p>
 
                 {/* Tech Stack */}
